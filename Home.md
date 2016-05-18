@@ -10,7 +10,8 @@ This guide is a attempt to teach you how to hack the following consoles Wii U, 3
 
   
     What is homebrew?
-ff
+  
+ Homebrew is the ability to run unsigned Code on your console of choice to do whatever you want. Make games, play paid games for free, Streaming without a capture card you name it and it is there. 
 
 
 
