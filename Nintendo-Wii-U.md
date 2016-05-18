@@ -48,11 +48,17 @@ Note! The computer you install it on must be on the same network that your Wii U
   |_ Dumpiine
 
   |_ hbl
+
   |_ kekploit
+
   |_ loadiinegx2
   |_ res
+
   |_ index.html
+
   |_ menu.json
+
   |_ menu.json.txt
+
 * Copy everything from inside the folder named 'root' from the file you just downloaded from my Mega to the root of your SD Card 
 
