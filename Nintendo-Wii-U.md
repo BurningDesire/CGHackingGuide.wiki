@@ -35,8 +35,8 @@ How do I self host my Homebrew setup?
 Download [this](https://mega.nz/#!Ik1QgApR!E67hCapWu9Y76_wsoLU9xRxecsjnqplo8-YNhmi39ME)
 * Install XAMMP
 * Go to  c:\xampp\htdocs\
-* Create a folder, name it what you want but for simplicity I will go with WiiU it should now look like this
-* Drag the inside of www to the folder you just created
+* Create a folder, name it what you want but for simplicity I will go with WiiU i
+* Drag the inside of www to the folder you just created and this is what it should look like:
 
 |__ Wii U 
 
