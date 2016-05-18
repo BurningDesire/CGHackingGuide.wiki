@@ -42,8 +42,11 @@ Note! The computer you install it on must be on the same network that your Wii U
 * Create a folder, name it what you want but for simplicity I will go with WiiU it should now look like this
 * Download this folder and drag inside of www to the folder you just created
 |__ Wii U 
+
   |_ Caffine
+
   |_ Dumpiine
+
   |_ hbl
   |_ kekploit
   |_ loadiinegx2
