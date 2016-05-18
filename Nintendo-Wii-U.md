@@ -14,10 +14,13 @@ Wii U hacking can be accomplished on the following firmware's
 * 5.5.0 
 * 5.5.1​
 
+***
+
 Loadiine
 
-***
 Loadiine is a Wii U backup loader created by dimok with a easy to use interface and region free sadly, it can't play online yet but hopefully that will come to be a reality in the near future! 
+
+***
 
    How do I setup loadiine?
 
