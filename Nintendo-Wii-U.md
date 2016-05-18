@@ -32,7 +32,7 @@ How do I self host my Homebrew setup?
 
 ### Note! The computer you install it on must be on the same network that your Wii U is
 
-Download [this](https://mega.nz/#!Ik1QgApR!E67hCapWu9Y76_wsoLU9xRxecsjnqplo8-YNhmi39ME)
+Download [this](#)
 * Install XAMMP
 * Go to  c:\xampp\htdocs\
 * Create a folder, name it what you want but for simplicity I will go with WiiU i
