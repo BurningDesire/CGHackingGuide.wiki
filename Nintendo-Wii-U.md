@@ -30,17 +30,16 @@ Loadiine is a Wii U backup loader created by dimok with a easy to use interface 
 
 How do I self host my Homebrew setup?
 
-* Install XAMMP (It will  be in the install package below)
-
 ***
 
 Note! The computer you install it on must be on the same network that your Wii U is
 
 ***
-
+Download [this](https://mega.nz/#!Ik1QgApR!E67hCapWu9Y76_wsoLU9xRxecsjnqplo8-YNhmi39ME)
+* Install XAMMP
 * Go to  c:\xampp\htdocs\
 * Create a folder, name it what you want but for simplicity I will go with WiiU it should now look like this
-* Download this folder and drag inside of www to the folder you just created
+* Drag the inside of www to the folder you just created
 
 |__ Wii U 
 
