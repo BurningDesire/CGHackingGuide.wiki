@@ -18,7 +18,7 @@ This guide is a attempt to teach you how to hack the following consoles Wii U, 3
 However we can credit these noticeable people
 
 * [MrRean](https://gbatemp.net/members/mrrean.321955/)
-* (https://twitter.com/nwplayer123?lang=en)
+* [NWPlayer123](https://twitter.com/nwplayer123?lang=en)
 * [Smealum](https://twitter.com/smealum)
 * [Marionumber1](https://gbatemp.net/members/marionumber1.266646/)
 * [ProTeam](http://wololo.net/2013/01/15/the-ark-guide-tutorials-tricks-tips-and-more/)
