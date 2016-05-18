@@ -11,7 +11,7 @@ This guide is a attempt to teach you how to hack the following consoles Wii U, 3
   
     What is homebrew?
   
- Homebrew is the ability to run unsigned Code on your console of choice to do whatever you want. Make games, play paid games for free, Streaming without a capture card you name it and it is there. If it isn't you can make it! We'll go over that later in the guide though. 
+ Homebrew is the ability to run unsigned Code on your console of choice to do whatever you want. Make games, play paid games for free, Streaming without a capture card you name it and it is there. If it isn't you can make it! We'll go over that later in the guide though. Homebrew is made possible by finding a game that well lets just say, wasn't well coded. Due to the game not being well coded there are bugs which can be exploited such as Cubic Ninja for the 3DS which was exploited by [Smealum](https://twitter.com/smealum) to give us homebrew access. 
 
 
 
