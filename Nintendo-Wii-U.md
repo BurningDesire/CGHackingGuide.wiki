@@ -22,7 +22,34 @@ Loadiine is a Wii U backup loader created by dimok with a easy to use interface 
 
 ***
 
-   How do I setup loadiine?
+   How do I setup loadiine / Wii U homebrew launcher?
 
- Great question! If you're on 5.3.2 - 5.5.1 then go [here](http://loadiine.ovh/index.php?l=777) on or WII U (the site in plain text is called loadiine.ovh and run the exploit your want!
+ Great question! If you're on 5.3.2 - 5.5.1 then go [here](http://loadiine.ovh/index.php?l=777) on your WII U (the site in plain text is called loadiine.ovh and run the exploit your want! However you can also self host. Which I will go over how to do as it is said self hosting is more stable. 
+
+***
+
+How do I self host my Homebrew setup?
+
+* Install XAMMP (It will  be in the install package below)
+
+***
+
+Note! The computer you install it on must be on the same network that your Wii U is
+
+***
+
+* Go to  c:\xampp\htdocs\
+* Create a folder, name it what you want but for simplicity I will go with WiiU it should now look like this
+* Download this folder and drag inside of www to the folder you just created
+|__ Wii U 
+  |_ Caffine
+  |_ Dumpiine
+  |_ hbl
+  |_ kekploit
+  |_ loadiinegx2
+  |_ res
+  |_ index.html
+  |_ menu.json
+  |_ menu.json.txt
+* Copy everything from inside the folder named 'root' from the file you just downloaded from my Mega to the root of your SD Card 
 
