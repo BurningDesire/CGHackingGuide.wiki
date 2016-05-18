@@ -24,5 +24,5 @@ Loadiine is a Wii U backup loader created by dimok with a easy to use interface 
 
    How do I setup loadiine?
 
- Great question! If you're on 5.3.2 - 5.5.1 then go [here](http://loadiine.ovh/index.php?l=777) and run the exploit you want!
+ Great question! If you're on 5.3.2 - 5.5.1 then go [here](http://loadiine.ovh/index.php?l=777) on or WII U (the site in plain text is called loadiine.ovh and run the exploit you want!
 
